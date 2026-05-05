@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Dashboard</h2>
+    <ul>
+      <li>🏠 Home</li>
+      <li>👥 Users</li>
+      <li>📊 Analytics</li>
+      <li>⚙️ Settings</li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <h1>Admin Dashboard</h1>
+
+    <!-- Cards -->
+    <div class="cards">
+      <div class="card">
+        <h3>Total Users</h3>
+        <p id="users">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Active Users</h3>
+        <p id="active">0</p>
+      </div>
+
+      <div class="card">
+        <h3>Revenue</h3>
+        <p id="revenue">₹0</p>
+      </div>
+    </div>
+    <h2>Add User</h2>
+<input type="text" id="name" placeholder="Name">
+<input type="email" id="email" placeholder="Email">
+<select id="status">
+  <option>Active</option>
+  <option>Inactive</option>
+</select>
+<button onclick="addUser()">Add</button>
+
+    <!-- Table -->
+    <div class="table-section">
+      <h2>User List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+</div>
+// Search Bar
+<input type="text" id="search" placeholder="Search..." onkeyup="searchUser()">
+<button onclick="toggleDark()">Dark Mode</button>
+
+ <script src="index.js"></script>
+
+</body>
+</html>
